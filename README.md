@@ -7,6 +7,8 @@
   <img alt="Version" src="https://img.shields.io/badge/version-13.0.7.5-informational">
 </p>
 
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
+
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
@@ -17,15 +19,16 @@ The 13.x line is mostly about the shell. Three interface skins ship in the box, 
 
 ## Screenshots
 
-![DVDFab 13 copy module with Full Disc, Main Movie, Clone, Merge and Customize modes shown on the launch screen](screenshots/dvdfab_2026_copy_modes.jpg)
+![DVDFab 13 copy module with Full Disc, Main Movie, Clone, Merge and Customize modes shown on the launch screen](screenshots/dvdfab-2026-1.jpg)
 
-![DVDFab 13 common settings dialog on the DVD Protection tab with PathPlayer and region options](screenshots/dvdfab_2026_protection_settings.jpg)
+![DVDFab 13 common settings dialog on the DVD Protection tab with PathPlayer and region options](screenshots/dvdfab-2026-2.jpg)
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **DVD and Blu-ray Copy:** Copies a disc to another disc, an ISO file or a folder in Full Disc, Main Movie, Clone, Merge and Customize modes.
 - **Ripper modules:** Converts DVD, Blu-ray and UHD titles to MP4, MKV or audio-only files with preset profiles for phones, TVs and consoles.
@@ -37,7 +40,14 @@ The 13.x line is mostly about the shell. Three interface skins ship in the box, 
 - **Built-in virtual drive:** DVDFab Virtual Drive mounts ISO images created by the toolkit, so the output can be played on the same machine.
 - **Video converter:** Converts ordinary video files between containers and codecs, with trimming, cropping and batch processing.
 
-## How it works
+## What's new in 13.0.7.5
+
+- **DVD and Blu-ray Copy**
+- **Ripper modules**
+- **UHD support**
+- **Creator**
+
+## How to install
 
 1. Press the download button on this page and save the DVDFab installer from the landing page, then run it on Windows 10 or 11.
 2. Follow the wizard to choose the install folder and the modules to install. The trial runs for 30 days with full access to the modules.
@@ -116,6 +126,13 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: dvdfab 2026 · dvdfab 2026 free download · dvdfab 2026 full version · dvdfab 2026 offline installer · dvdfab 2026 windows 11 · dvdfab 2026 windows 10 · dvdfab 2026 setup · dvdfab 2026 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
