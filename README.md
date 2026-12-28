@@ -10,7 +10,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_dvdfab-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 DVDFab 2026 is version 13.0.7.5 of Fengtao Software's disc toolkit, the package listed on the vendor's download center as DVDFab 13. It is commercial software, sold per module or as the All-In-One bundle, and the installer covers everything from DVD Copy to UHD Ripper in one shell that switches tools from a launchpad.
@@ -24,7 +24,7 @@ The 13.x line is mostly about the shell. Three interface skins ship in the box, 
 ![DVDFab 13 common settings dialog on the DVD Protection tab with PathPlayer and region options](screenshots/dvdfab-2026-2.jpg)
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_dvdfab-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -124,7 +124,7 @@ Copy, ripping, conversion and burning work without an internet connection. Licen
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_dvdfab-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 
