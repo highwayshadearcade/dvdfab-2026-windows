@@ -29,7 +29,6 @@ The 13.x line is mostly about the shell. Three interface skins ship in the box, 
 
 ## Features
 
-
 - **DVD and Blu-ray Copy:** Copies a disc to another disc, an ISO file or a folder in Full Disc, Main Movie, Clone, Merge and Customize modes.
 - **Ripper modules:** Converts DVD, Blu-ray and UHD titles to MP4, MKV or audio-only files with preset profiles for phones, TVs and consoles.
 - **UHD support:** The UHD Copy and UHD Ripper modules handle 4K Blu-ray discs when the drive and firmware meet the vendor's UHD requirements.
@@ -126,9 +125,6 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_dvdfab-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: dvdfab 2026 · dvdfab 2026 free download · dvdfab 2026 full version · dvdfab 2026 offline installer · dvdfab 2026 windows 11 · dvdfab 2026 windows 10 · dvdfab 2026 setup · dvdfab 2026 x64*
 
 ## Credits
 
